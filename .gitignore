@@ -1,0 +1,32 @@
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editors / IDEs
+.vscode/
+.idea/
+
+# Generated results (regenerate with scripts/run_*.py)
+# Comment these out if you want to commit results for reproducibility.
+# results/figures/*.png
+# results/*.csv
+
+# Model artifacts
+*.pkl
+*.joblib
+*.h5
+
+# Jupyter
+*.ipynb_checkpoints

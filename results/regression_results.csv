@@ -1,0 +1,6 @@
+model,cv_mean_rmse,cv_std_rmse,test_rmse
+Random Forest,36.5868,1.4171,38.4384
+Linear Regression,36.6142,0.9842,37.575
+SVM (Polynomial),36.9891,1.2649,37.5571
+Gradient Boosting,39.4832,1.6736,39.827
+Decision Tree,43.0255,3.4903,43.5341

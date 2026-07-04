@@ -1,0 +1,9 @@
+model,cv_mean_accuracy,cv_std_accuracy,test_accuracy
+SVM (Polynomial),0.5064,0.0085,0.5254
+Logistic Regression,0.5035,0.0353,0.4972
+Dummy,0.5007,0.0035,0.5085
+SVM (Linear),0.4908,0.0488,0.5085
+Decision Tree,0.4837,0.0138,0.4972
+AdaBoost (Decision Tree),0.478,0.0328,0.4859
+Random Forest,0.4752,0.0119,0.5424
+SGD,0.4638,0.0289,0.5254

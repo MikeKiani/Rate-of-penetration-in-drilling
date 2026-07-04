@@ -1,0 +1,20 @@
+pandas>=1.5
+numpy>=1.23
+scikit-learn>=1.1
+scipy>=1.9
+matplotlib>=3.6
+seaborn>=0.12
+
+# Optional: used by scripts/run_regression.py for gradient boosting if
+# available; falls back to sklearn.ensemble.GradientBoostingRegressor
+# automatically if not installed.
+xgboost>=1.7
+
+# Optional: only needed to run the neural-network experiments in the
+# original exploratory notebook (notebooks/Drilling_Project_original.ipynb).
+# Not required by anything in src/ or scripts/.
+# tensorflow>=2.11
+
+# Development / testing
+pytest>=7.0
+jupyter>=1.0
